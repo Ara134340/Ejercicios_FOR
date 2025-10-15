@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\FOR4\FOR4\bin\Debug\net8.0\FOR4.exe
+C:\Users\HP\source\repos\FOR4\FOR4\bin\Debug\net8.0\FOR4.deps.json
+C:\Users\HP\source\repos\FOR4\FOR4\bin\Debug\net8.0\FOR4.runtimeconfig.json
+C:\Users\HP\source\repos\FOR4\FOR4\bin\Debug\net8.0\FOR4.dll
+C:\Users\HP\source\repos\FOR4\FOR4\bin\Debug\net8.0\FOR4.pdb
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\FOR4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\FOR4.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\FOR4.AssemblyInfo.cs
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\FOR4.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\FOR4.dll
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\refint\FOR4.dll
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\FOR4.pdb
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\FOR4.genruntimeconfig.cache
+C:\Users\HP\source\repos\FOR4\FOR4\obj\Debug\net8.0\ref\FOR4.dll
